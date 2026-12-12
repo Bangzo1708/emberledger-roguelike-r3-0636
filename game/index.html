@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERLEDGER — Descent of the Ash Cartographer</title>
+<meta name="description" content="A roguelike deckbuilder in a burning archive-tower: tear spell-pages from the fire, read enemy intents, chart nine floors, and face the Indexer.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="ember-canvas" width="1280" height="720"></canvas>
+
+  <header id="top-bar">
+    <div id="brand">
+      <div id="brand-mark">✦</div>
+      <div>
+        <div id="brand-name">EMBERLEDGER</div>
+        <div id="brand-sub">DESCENT OF THE ASH CARTOGRAPHER</div>
+      </div>
+    </div>
+    <div id="run-stats">
+      <span class="stat-chip" id="stat-hp">♥ 62/80</span>
+      <span class="stat-chip gold" id="stat-gold">◉ 147 GOLD</span>
+      <span class="stat-chip" id="stat-floor">FLOOR 6 · THE SMOKE GALLERY</span>
+      <span class="stat-chip" id="stat-seed">SEED ASH-4217</span>
+    </div>
+    <div id="relic-bar" title="Relics"></div>
+  </header>
+
+  <div id="mini-map-strip" aria-label="Run map progress"></div>
+
+  <main id="screen"></main>
+
+  <footer id="help-bar">
+    <span><b>1–5</b> play card</span><span><b>Click enemy</b> to strike</span>
+    <span><b>E</b> end turn</span><span><b>M</b> map</span><span><b>D</b> deck</span>
+    <span class="help-right">Every page you burn redraws the tower.</span>
+  </footer>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
